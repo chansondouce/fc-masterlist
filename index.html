@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -56,7 +55,7 @@
             width: 100%;
             padding: 50px 75px;
             color: #fff;
-            background: rgb(178, 189, 126);
+            background: #407aa0;
         }
 
         h1 {
@@ -94,11 +93,7 @@
             overflow-y: auto;
             padding: 280px 50px 50px 75px;
             color: #fff;
-
-            background-image: url("https://i.imgur.com/D4eJyZU.jpg");
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
+            background-color: #a9cce3;
         }
 
         h3 {
@@ -118,6 +113,8 @@
             color: inherit;
             background: transparent;
             font-size: 13px;
+            text-align: left;
+            transition: opacity .2s ease;
         }
 
         .filters button::before {
@@ -131,6 +128,10 @@
         .filters button.is-checked::before {
             content: '\f046';
             color: #fff;
+        }
+
+        .filters button:hover {
+            opacity: .7;
         }
 
         /* MAIN */
@@ -190,14 +191,6 @@
             margin: 0 0 5px;
             font-size: 18px;
             text-transform: uppercase;
-        }
-
-        h2::after {
-            content: '\00ae';
-            font-size: 60%;
-            font-weight: normal;
-            margin-left: 1px;
-            vertical-align: super;
         }
 
         /* COLORES DE TARJETAS */
@@ -269,8 +262,7 @@
                 width: 100%;
                 height: auto;
                 padding: 20px 25px;
-                background-image: none;
-                background-color: #b2bd7e;
+                background-color: #a9cce3;
                 overflow: visible;
             }
 
@@ -311,11 +303,6 @@
 
         <div class="desc">
             lista de fcs que me gusta utilizar o que quiero utilizar en rp.
-
-            <button class="back" onclick="history.back()">
-                <i aria-hidden="true" class="fa fa-chevron-left"></i>
-                &nbsp;Go Back.
-            </button>
         </div>
     </header>
 
@@ -355,34 +342,334 @@
 
         <div class="grid">
 
-            <!-- test fc -->
-
-            <article class="grid-item trois masc yellow">
+        <article class="grid-item deux fem green">
 
                 <figure>
                     <img
-                        src="https://i.imgur.com/dSjDT6F.png"
-                        alt="Aaron Tveit"
+                        src="images/alison-oliver.jpg"
+                        alt="Alison Oliver"
                         loading="lazy"
                     >
                 </figure>
 
                 <div class="content">
                     <div class="name">
-                        <h2>aaron tveit</h2>
+                        <h2>alison oliver</h2>
+                        cork, 1997.
+                    </div>
+                </div>
+
+            </article>
+
+            <article class="grid-item quatre fem blue">
+
+                <figure>
+                    <img
+                        src="images/amanda-seyfried.jpg"
+                        alt="Amanda Seyfried"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>amanda seyfried</h2>
                         middletown, 1983.
                     </div>
                 </div>
 
             </article>
 
-            <!-- more fcs -->
+            <article class="grid-item deux fem yellow">
+
+                <figure>
+                    <img
+                        src="images/anamaria-vartolomei.jpg"
+                        alt="Anamaria Vartolomei"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>anamaria vartolomei</h2>
+                        bacău, 1999.
+                    </div>
+                </div>
+
+            </article>
+
+            <article class="grid-item deux fem pink">
+
+                <figure>
+                    <img
+                        src="images/bella-maclean.jpg"
+                        alt="Bella Maclean"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>bella maclean</h2>
+                        new york city, 1997.
+                    </div>
+                </div>
+
+            </article>
+
+            <article class="grid-item quatre masc blue">
+
+                <figure>
+                    <img
+                        src="images/diego-martin.jpg"
+                        alt="Diego Martín"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>diego martín</h2>
+                        madrid, 1974.
+                    </div>
+                </div>
+
+            </article>
+
+                <article class="grid-item trois fem green">
+
+                <figure>
+                    <img
+                        src="images/emma-mackey.jpg"
+                        alt="Emma Mackey"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>emma mackey</h2>
+                        le mans, 1996.
+                    </div>
+                </div>
+
+            </article>
+
+            <article class="grid-item trois fem purple">
+
+                <figure>
+                    <img
+                        src="images/freya-mavor.jpg"
+                        alt="Freya Mavor"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>freya mavor</h2>
+                        glasgow, 1993.
+                    </div>
+                </div>
+
+            </article>
+
+                <article class="grid-item trois fem orange">
+
+                <figure>
+                    <img
+                        src="images/imogen-poots.jpg"
+                        alt="Imogen Poots"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>imogen poots</h2>
+                        london, 1989.
+                    </div>
+                </div>
+
+            </article>
+
+            <article class="grid-item trois masc orange">
+
+                <figure>
+                    <img
+                        src="images/jesse-plemons.jpg"
+                        alt="Jesse Plemons"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>jesse plemons</h2>
+                        dallas, 1988.
+                    </div>
+                </div>
+
+            </article>
+
+                <article class="grid-item trois masc green">
+
+                <figure>
+                    <img
+                        src="images/jonathan-bailey.jpg"
+                        alt="Jonathan Bailey"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>jonathan bailey</h2>
+                        oxfordshire, 1988.
+                    </div>
+                </div>
+
+            </article>
+
+            <article class="grid-item trois fem yellow">
+
+                <figure>
+                    <img
+                        src="images/juno-temple.jpg"
+                        alt="Juno Temple"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>juno temple</h2>
+                        london, 1989.
+                    </div>
+                </div>
+
+            </article>
+
+                <article class="grid-item quatre masc purple">
+
+                <figure>
+                    <img
+                        src="images/louis-garrel.jpg"
+                        alt="Louis Garrel"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>louis garrel</h2>
+                        paris, 1983.
+                    </div>
+                </div>
+
+            </article>
+
+                    <article class="grid-item deux fem pink">
+
+                <figure>
+                    <img
+                        src="images/lukita-maxwell.jpg"
+                        alt="Lukita Maxwell"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>lukita maxwell</h2>
+                        jakarta, 2001.
+                    </div>
+                </div>
+
+            </article>
+
+             <article class="grid-item trois fem green">
+
+                <figure>
+                    <img
+                        src="images/mariana-di-girolamo.jpg"
+                        alt="Mariana Di Girolamo"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>mariana di girolamo</h2>
+                        santiago de chile, 1990.
+                    </div>
+                </div>
+
+            </article>
+
+            <article class="grid-item trois masc yellow">
+
+                <figure>
+                    <img
+                        src="images/miguel-bernardeau.jpg"
+                        alt="Miguel Bernardeau"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>miguel bernardeau</h2>
+                        valència, 1996.
+                    </div>
+                </div>
+
+            </article>
+
+            <article class="grid-item trois fem blue">
+
+                <figure>
+                    <img
+                        src="images/myhala.jpg"
+                        alt="Myha'la Herrold"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>myha'la herrold</h2>
+                        san jose, 1996.
+                    </div>
+                </div>
+
+            </article>
+
+             <article class="grid-item quatre masc pink">
+
+                <figure>
+                    <img
+                        src="images/sam-rockwell.jpg"
+                        alt="Sam Rockwell"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>sam rockwell</h2>
+                        daly city, 1968.
+                    </div>
+                </div>
+
+            </article>
 
         </div>
 
     </main>
 
-    <!-- tumblr credit -->
+    <!-- TUMBLR CREDIT -->
 
     <a
         href="https://ikilledtherpc.tumblr.com"
@@ -392,7 +679,7 @@
         <div id="credit">ikilledtherpc.</div>
     </a>
 
-    <!-- filters -->
+    <!-- FILTERS -->
 
     <script>
 
@@ -420,15 +707,18 @@
 
             });
 
-            // reload
+            // IMÁGENES
 
             $grid.imagesLoaded().progress(function() {
                 $grid.isotope('layout');
             });
 
-            // combined filters
+            // FILTROS COMBINADOS
 
-            var filters = {};
+            var filters = {
+                division: '',
+                availability: ''
+            };
 
             $('.filters').on('click', '.button', function() {
 
@@ -448,7 +738,7 @@
 
             });
 
-            // buttons
+            // BOTONES ACTIVOS
 
             $('.button-group').each(function() {
 
