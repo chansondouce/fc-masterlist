@@ -49,7 +49,7 @@
         /* HEADER */
 
         header {
-            position: absolute;
+            position: fixed;
             top: 0;
             z-index: 100;
             width: 100%;
@@ -193,14 +193,18 @@
             text-transform: uppercase;
         }
 
-        /* COLORES DE TARJETAS */
+/* COLORES DE TARJETAS */
 
-        .orange figure { background: #b57f50; }
-        .blue figure { background: #b4d2ba; }
-        .green figure { background: #b2bd7e; }
-        .purple figure { background: #e1b7eb; }
-        .yellow figure { background: #ede5ad; }
-        .pink figure { background: #db7681; }
+        .grid-item:nth-child(10n + 1) figure { background: #c58a62; } /* terracota */
+        .grid-item:nth-child(10n + 2) figure { background: #9fc5b2; } /* verde agua */
+        .grid-item:nth-child(10n + 3) figure { background: #b5bd78; } /* oliva */
+        .grid-item:nth-child(10n + 4) figure { background: #d7a4df; } /* lila */
+        .grid-item:nth-child(10n + 5) figure { background: #e8d98c; } /* amarillo */
+        .grid-item:nth-child(10n + 6) figure { background: #e6a0b5; } /* rosa */
+        .grid-item:nth-child(10n + 7) figure { background: #8fb8d8; } /* azul */
+        .grid-item:nth-child(10n + 8) figure { background: #d98d83; } /* coral */
+        .grid-item:nth-child(10n + 9) figure { background: #a9a0c9; } /* malva */
+        .grid-item:nth-child(10n + 10) figure { background: #b7a18a; } /* beige */
 
         /* CRÉDITO */
 
@@ -342,7 +346,7 @@
 
         <div class="grid">
 
-        <article class="grid-item deux fem green">
+        <article class="grid-item deux fem">
 
                 <figure>
                     <img
@@ -361,7 +365,7 @@
 
             </article>
 
-            <article class="grid-item quatre fem blue">
+            <article class="grid-item quatre fem">
 
                 <figure>
                     <img
@@ -380,7 +384,7 @@
 
             </article>
 
-            <article class="grid-item deux fem yellow">
+            <article class="grid-item deux fem">
 
                 <figure>
                     <img
@@ -399,7 +403,26 @@
 
             </article>
 
-            <article class="grid-item deux fem pink">
+            <article class="grid-item trois masc">
+
+                <figure>
+                    <img
+                        src="images/anthony-boyle.jpg"
+                        alt="Anthony Boyle"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>anthony boyle</h2>
+                        belfast, 1994.
+                    </div>
+                </div>
+
+            </article>
+
+            <article class="grid-item deux fem">
 
                 <figure>
                     <img
@@ -418,7 +441,7 @@
 
             </article>
 
-        <article class="grid-item deux fem yellow">
+        <article class="grid-item deux fem">
 
                 <figure>
                     <img
@@ -437,7 +460,26 @@
 
             </article>
 
-            <article class="grid-item quatre masc blue">
+            <article class="grid-item quatre masc">
+
+                <figure>
+                    <img
+                        src="images/christopher-abbott.jpg"
+                        alt="Christopher Abbott"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>christopher abbott</h2>
+                        greenwich, 1986.
+                    </div>
+                </div>
+
+            </article>
+
+            <article class="grid-item quatre masc">
 
                 <figure>
                     <img
@@ -456,7 +498,26 @@
 
             </article>
 
-                <article class="grid-item trois fem green">
+            <article class="grid-item trois masc">
+
+                <figure>
+                    <img
+                        src="images/donal-finn.jpg"
+                        alt="Dónal Finn"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>dónal finn</h2>
+                        dromina, 1995.
+                    </div>
+                </div>
+
+            </article>
+
+                <article class="grid-item trois fem">
 
                 <figure>
                     <img
@@ -475,7 +536,7 @@
 
             </article>
 
-        <article class="grid-item une fem orange">
+        <article class="grid-item une fem">
 
                 <figure>
                     <img
@@ -494,7 +555,7 @@
 
             </article>
 
-            <article class="grid-item trois fem purple">
+            <article class="grid-item trois fem">
 
                 <figure>
                     <img
@@ -513,7 +574,26 @@
 
             </article>
 
-            <article class="grid-item deux fem blue">
+            <article class="grid-item quatre masc">
+
+                <figure>
+                    <img
+                        src="images/gael-garcia-bernal.jpg"
+                        alt="Gael García Bernal"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>gael garcía bernal</h2>
+                        guadalajara, 1978.
+                    </div>
+                </div>
+
+            </article>
+
+            <article class="grid-item deux fem">
 
                 <figure>
                     <img
@@ -532,7 +612,7 @@
 
             </article>
 
-                <article class="grid-item trois fem orange">
+                <article class="grid-item trois fem">
 
                 <figure>
                     <img
@@ -551,7 +631,7 @@
 
             </article>
 
-            <article class="grid-item trois masc orange">
+            <article class="grid-item trois masc">
 
                 <figure>
                     <img
@@ -570,7 +650,7 @@
 
             </article>
 
-                <article class="grid-item trois masc green">
+                <article class="grid-item trois masc">
 
                 <figure>
                     <img
@@ -589,7 +669,7 @@
 
             </article>
 
-            <article class="grid-item trois fem yellow">
+            <article class="grid-item trois fem">
 
                 <figure>
                     <img
@@ -608,7 +688,26 @@
 
             </article>
 
-                <article class="grid-item quatre masc purple">
+                <article class="grid-item trois fem">
+
+                <figure>
+                    <img
+                        src="images/kaya-scodelario.jpg"
+                        alt="Kaya Scodelario"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>kaya scodelario</h2>
+                        haywards heath, 1992.
+                    </div>
+                </div>
+
+            </article>
+
+                <article class="grid-item quatre masc">
 
                 <figure>
                     <img
@@ -627,7 +726,7 @@
 
             </article>
 
-                    <article class="grid-item deux fem pink">
+                    <article class="grid-item deux fem">
 
                 <figure>
                     <img
@@ -646,7 +745,7 @@
 
             </article>
 
-             <article class="grid-item trois fem green">
+             <article class="grid-item trois fem">
 
                 <figure>
                     <img
@@ -665,7 +764,7 @@
 
             </article>
 
-            <article class="grid-item trois fem pink">
+            <article class="grid-item trois fem">
 
                 <figure>
                     <img
@@ -684,7 +783,7 @@
 
             </article>
 
-            <article class="grid-item trois masc yellow">
+            <article class="grid-item trois masc">
 
                 <figure>
                     <img
@@ -703,7 +802,7 @@
 
             </article>
 
-            <article class="grid-item trois fem blue">
+            <article class="grid-item trois fem">
 
                 <figure>
                     <img
@@ -722,7 +821,45 @@
 
             </article>
 
-                <article class="grid-item deux fem purple">
+                <article class="grid-item trois fem">
+
+                <figure>
+                    <img
+                        src="images/olivia-cooke.jpg"
+                        alt="Olivia Cooke"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>olivia cooke</h2>
+                        oldham, 1993.
+                    </div>
+                </div>
+
+            </article>
+
+                <article class="grid-item quatre masc">
+
+                <figure>
+                    <img
+                        src="images/robert-pattinson.jpg"
+                        alt="Robert Pattinson"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>robert pattinson</h2>
+                        london, 1986.
+                    </div>
+                </div>
+
+            </article>
+
+                <article class="grid-item deux fem">
 
                 <figure>
                     <img
@@ -741,7 +878,7 @@
 
             </article>
 
-             <article class="grid-item quatre masc pink">
+             <article class="grid-item quatre masc">
 
                 <figure>
                     <img
@@ -760,7 +897,7 @@
 
             </article>
 
-            <article class="grid-item trois masc orange">
+            <article class="grid-item trois masc">
 
                 <figure>
                     <img
@@ -774,6 +911,44 @@
                     <div class="name">
                         <h2>sean teale</h2>
                         london, 1992.
+                    </div>
+                </div>
+
+            </article>
+
+                <article class="grid-item trois fem">
+
+                <figure>
+                    <img
+                        src="images/stacy-martin.jpg"
+                        alt="Stacy Martin"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>stacy martin</h2>
+                        paris, 1990.
+                    </div>
+                </div>
+
+            </article>
+
+            <article class="grid-item trois fem">
+
+                <figure>
+                    <img
+                        src="images/tanya-reynolds.jpg"
+                        alt="Tanya Reynolds"
+                        loading="lazy"
+                    >
+                </figure>
+
+                <div class="content">
+                    <div class="name">
+                        <h2>tanya reynolds</h2>
+                        hemel hempstead, 1991.
                     </div>
                 </div>
 
