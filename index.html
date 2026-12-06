@@ -665,25 +665,6 @@
 
             </article>
 
-             <article class="grid-item trois fem green">
-
-                <figure>
-                    <img
-                        src="images/mariana-di-girolamo.jpg"
-                        alt="Mariana Di Girolamo"
-                        loading="lazy"
-                    >
-                </figure>
-
-                <div class="content">
-                    <div class="name">
-                        <h2>mariana di girolamo</h2>
-                        santiago de chile, 1990.
-                    </div>
-                </div>
-
-            </article>
-
             <article class="grid-item trois fem pink">
 
                 <figure>
@@ -802,7 +783,7 @@
 
     </main>
 
-    <!-- TUMBLR CREDIT -->
+        <!-- TUMBLR CREDIT -->
 
     <a
         href="https://ikilledtherpc.tumblr.com"
@@ -823,9 +804,10 @@
                 itemSelector: '.grid-item',
 
                 masonry: {
-                    columnWidth: 250,
+                    columnWidth: '.grid-item',
                     fitWidth: true,
-                    gutter: 3
+                    gutter: 3,
+                    horizontalOrder: true
                 },
 
                 hiddenStyle: {
